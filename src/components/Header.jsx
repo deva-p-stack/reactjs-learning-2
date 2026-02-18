@@ -10,7 +10,7 @@ function Header(props){
 
 {/* left  */}
 <div className=" flex ">
-<h3 className="text-xl text-gray-300"> ID CARD Preview </h3>
+<h3 className="text-xl text-gray-300"> ID CARD PREVIEW </h3>
 </div>
 
 
